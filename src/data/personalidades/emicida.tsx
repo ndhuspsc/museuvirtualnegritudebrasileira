@@ -15,7 +15,7 @@ export const emicida: Personalidade = {
     "Letrista, compositor e cantor paulistano que revolucionou o hip-hop nacional, uniu o rap ao samba, à MPB e ao gospel e se tornou um dos intelectuais públicos mais influentes do Brasil.",
   // TODO: ajustar os caminhos das imagens e o link do artista
   fotoBanner: "/Assets/Emicida/fundo.jpg",
-  fotoPerfil: "/Assets/Emicida/Emicida.png",
+  fotoPerfil: "/Assets/Emicida/Emicida.jpeg",
   artistaLink: "https://www.instagram.com/al.umbramento",
   artistaArroba: "@al.umbramento",
 
