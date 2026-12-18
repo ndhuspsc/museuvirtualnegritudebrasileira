@@ -94,9 +94,8 @@ export default function Sobre() {
             O Projeto Museu Virtual
           </h2>
           <p className="text-center" style={{ color: "var(--mid)", fontSize: "1.1rem" }}>
-            O museu nasceu como um projeto do{" "}
-            <strong>Núcleo de Direitos Humanos da USP São Carlos</strong>,
-            projeto orientado pelo professor{" "}
+            O museu nasceu como um projeto orientado pelo professor{" "}
+            <br />
             <a
               href="https://sites.icmc.usp.br/njunior/"
               style={{ color: "var(--purple)" }}
@@ -175,8 +174,7 @@ export default function Sobre() {
 
                 <p className="team-card-desc mb-4">
                   Professor Associado (Nível 3) do Departamento de Matemática do
-                  ICMC-USP, em São Carlos. Presidente do Núcleo de Direitos
-                  Humanos e orientador central desta iniciativa.
+                  ICMC-USP, em São Carlos. Orientador central desta iniciativa.
                 </p>
 
                 <div
